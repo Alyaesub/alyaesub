@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Aly 👋
 
+Full-stack developer specialized in **DevSecOps**, **Application Security** and secure software development.
 
-**Alyaesub/alyaesub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web applications, backend services, command-line tools and cybersecurity projects.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ... teste
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+* **Languages:** JavaScript, TypeScript, Python, C, Bash
+* **Frontend:** React, Next.js, HTML, CSS
+* **Backend:** Node.js, Express, APIs, SQL
+* **DevOps:** Linux, Docker, CI/CD, GitHub Actions
+* **Security:** AppSec, secure coding, vulnerability analysis, pentesting and ethical hacking
 
+## 🔐 Current Focus
+
+* Building secure applications and development pipelines
+* Automating security checks in CI/CD
+* Developing cybersecurity tools in Python and C
+* Practising web security, Linux security and ethical hacking
+
+## 🚀 Projects
+
+You will find projects related to:
+
+* Full-stack web development
+* Network and log analysis
+* System auditing
+* Secure development
+* Cybersecurity labs and pentesting
+
+> Security should be integrated into development, not added at the end.
