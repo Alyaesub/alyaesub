@@ -7,7 +7,7 @@ I build web applications, backend services, command-line tools and cybersecurity
 ## 🛠️ Tech Stack
 
 * **Languages:** JavaScript, TypeScript, Python, C, Bash
-* **Frontend:** React, Next.js, HTML, CSS
+* **Frontend:** React, Next.js
 * **Backend:** Node.js, Express, APIs, SQL
 * **DevOps:** Linux, Docker, CI/CD, GitHub Actions
 * **Security:** AppSec, secure coding, vulnerability analysis, pentesting and ethical hacking
