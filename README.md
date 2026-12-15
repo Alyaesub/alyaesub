@@ -1,4 +1,4 @@
-# Hi, I'm Aly 👋
+# Hi, I'm Aly
 
 **DevSecOps & Offensive Security** — freelance penetration tester & security auditor.
 
@@ -11,19 +11,19 @@ I come from software development and moved into security: I break, harden and au
 * Application security and secure development (DevSecOps)
 * CTF player — member of team **Pwneglyph**
 
-## 🧰 Toolbox
+## Toolbox
 
 * **Offensive:** Burp Suite, nmap, ffuf, Ghidra, gdb/pwndbg, Wireshark
 * **Languages:** Python, C, Bash, JavaScript, TypeScript
 * **Dev:** Node.js, React, Next.js, SQL, APIs
 * **DevOps:** Linux, Docker, CI/CD, GitHub Actions
 
-## 🚩 CTF
+## CTF
 
 * Write-ups: [github.com/Alyaesub/writeups](https://github.com/Alyaesub/writeups)
 * CTFtime: https://ctftime.org/user/278942
 
-## 🛠️ Projects
+## Projects
 
 * Security & pentest tooling (Python / C)
 * Network and log analysis, system auditing
