@@ -4,7 +4,7 @@
 
 I come from software development and moved into security: I break, harden and audit systems, build security tooling, and play CTFs. Dev background, offensive mindset.
 
-## 🔎 Focus
+## Focus
 
 * Penetration testing & security audits (web, network, systems)
 * Offensive security & ethical hacking
