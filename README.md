@@ -1,32 +1,31 @@
 # Hi, I'm Aly 👋
 
-Full-stack developer specialized in **DevSecOps**, **Application Security** and secure software development.
+**DevSecOps & Offensive Security** — freelance penetration tester & security auditor.
 
-I build web applications, backend services, command-line tools and cybersecurity projects.
+I come from software development and moved into security: I break, harden and audit systems, build security tooling, and play CTFs. Dev background, offensive mindset.
 
-## 🛠️ Tech Stack
+## 🔎 Focus
 
-* **Languages:** JavaScript, TypeScript, Python, C, Bash
-* **Frontend:** React, Next.js
-* **Backend:** Node.js, Express, APIs, SQL
+* Penetration testing & security audits (web, network, systems)
+* Offensive security & ethical hacking
+* Application security and secure development (DevSecOps)
+* CTF player — member of team **Pwneglyph**
+
+## 🧰 Toolbox
+
+* **Offensive:** Burp Suite, nmap, ffuf, Ghidra, gdb/pwndbg, Wireshark
+* **Languages:** Python, C, Bash, JavaScript, TypeScript
+* **Dev:** Node.js, React, Next.js, SQL, APIs
 * **DevOps:** Linux, Docker, CI/CD, GitHub Actions
-* **Security:** AppSec, secure coding, vulnerability analysis, pentesting and ethical hacking
 
-## 🔐 Current Focus
+## 🚩 CTF
 
-* Building secure applications and development pipelines
-* Automating security checks in CI/CD
-* Developing cybersecurity tools in Python and C
-* Practising web security, Linux security and ethical hacking
+* Write-ups: [github.com/Alyaesub/writeups](https://github.com/Alyaesub/writeups)
+* CTFtime: https://ctftime.org/user/278942
 
-## 🚀 Projects
+## 🛠️ Projects
 
-You will find projects related to:
-
-* Full-stack web development
-* Network and log analysis
-* System auditing
-* Secure development
-* Cybersecurity labs and pentesting
-
-> Security should be integrated into development, not added at the end.
+* Security & pentest tooling (Python / C)
+* Network and log analysis, system auditing
+* Secure development & CI/CD security automation
+* Cybersecurity labs & CTF write-ups
